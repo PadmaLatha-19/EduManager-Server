@@ -1,4 +1,4 @@
-const User = require('../schema/user');
+const User = require('../schema/User');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const fs = require('fs/promises');
