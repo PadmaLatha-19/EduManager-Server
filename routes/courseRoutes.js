@@ -7,7 +7,7 @@ const {
     getCourseById,
     updateCourse,
     deleteCourse
-} = require('../controllers/CourseController');
+} = require('../controllers/courseController');
 
 router.post('/', createCourse);
 router.get('/', getCourses);
