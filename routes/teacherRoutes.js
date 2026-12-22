@@ -7,7 +7,7 @@ const {
     getTeacherById,
     updateTeacher,
     deleteTeacher
-} = require('../controllers/TeacherController');
+} = require('../controllers/teacherController');
 
 router.post('/', createTeacher);
 router.get('/', getTeachers);
