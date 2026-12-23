@@ -1,5 +1,5 @@
 const jwt = require('jsonwebtoken');
-const User = require('../schema/user');
+const User = require('../schema/User');
 
 const protect = async (req, res, next) => {
     const authorization = req.headers.authorization;
